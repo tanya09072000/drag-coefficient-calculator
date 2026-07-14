@@ -1,0 +1,22 @@
+# MATLAB autosave files
+*.asv
+
+# MATLAB backup files
+*.m~
+
+# MATLAB generated folders
+slprj/
+work/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
